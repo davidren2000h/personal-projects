@@ -40,6 +40,7 @@ export const PLAYER_MAX_POWER_LEVEL = 6;   // levels 0-6
 // Missile tiers: damage multiplier = 2^(tier-1)  →  1×, 2×, 4×; color = white, blue, red
 export const MISSILE_TIER_MAX = 3;
 export const MISSILE_TIER_DAMAGE = [3, 6, 12];
+export const MISSILE_TIER_SCALE = [1, 1, 1];
 export const MISSILE_TIER_COLORS = ['#FFFFFF', '#42A5F5', '#EF5350'];
 
 // ── Enemies ─────────────────────────────────────────────

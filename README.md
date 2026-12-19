@@ -6,25 +6,25 @@
 
 ### 游戏
 
-| 项目 | 简介 | 原有网页 |
+| 项目 | 简介 | 在线使用 |
 | --- | --- | --- |
-| [80points](games/80points/) | 传统中国纸牌游戏八十分 | [打开](https://davidren2000h.github.io/80points/) |
-| [GongZhu](games/GongZhu/) | 拱猪纸牌游戏 | [打开](https://davidren2000h.github.io/GongZhu/) |
-| [WBGG](games/WBGG/) | Wikipedia 知识猜谜游戏 | [打开](https://davidren2000h.github.io/WBGG/) |
-| [Raiden](games/Raiden/) | 雷电射击游戏 | [打开](https://davidren2000h.github.io/Raiden/) |
-| [Breakout](games/Breakout/) | 打砖块游戏 | [打开](https://davidren2000h.github.io/Breakout/) |
-| [BattleCity](games/BattleCity/) | 坦克大战游戏 | [打开](https://davidren2000h.github.io/BattleCity/) |
+| [80points](games/80points/) | 传统中国纸牌游戏八十分 | [打开](https://davidren2000h.github.io/personal-projects/80points/) |
+| [GongZhu](games/GongZhu/) | 拱猪纸牌游戏 | [打开](https://davidren2000h.github.io/personal-projects/GongZhu/) |
+| [WBGG](games/WBGG/) | Wikipedia 知识猜谜游戏 | [打开](https://davidren2000h.github.io/personal-projects/WBGG/) |
+| [Raiden](games/Raiden/) | 雷电射击游戏 | [打开](https://davidren2000h.github.io/personal-projects/Raiden/) |
+| [Breakout](games/Breakout/) | 打砖块游戏 | [打开](https://davidren2000h.github.io/personal-projects/Breakout/) |
+| [BattleCity](games/BattleCity/) | 坦克大战游戏 | [打开](https://davidren2000h.github.io/personal-projects/BattleCity/) |
 
 ### 应用
 
-| 项目 | 简介 | 原有网页 |
+| 项目 | 简介 | 在线使用 |
 | --- | --- | --- |
-| [WorkoutLog](apps/WorkoutLog/) | 健身日志网页版 | [打开](https://davidren2000h.github.io/WorkoutLog/) |
+| [WorkoutLog](apps/WorkoutLog/) | 健身日志网页版 | [打开](https://davidren2000h.github.io/personal-projects/WorkoutLog/) |
 | [Workoutlog_iOS](apps/Workoutlog_iOS/) | 健身日志 iOS 版 | — |
 
 ### 工具
 
-| 项目 | 简介 | 原有网页 |
+| 项目 | 简介 | 在线使用 |
 | --- | --- | --- |
 | [LRaSDT](tools/LRaSDT/) | 歌词识别与同步显示工具 | — |
 | [ChatGPT-conversation-downloader](tools/ChatGPT-conversation-downloader/) | ChatGPT 对话下载器 | — |
@@ -32,10 +32,10 @@
 
 ### 个人网站
 
-| 项目 | 简介 | 原有网页 |
+| 项目 | 简介 | 在线使用 |
 | --- | --- | --- |
 | [RLWB](websites/RLWB/) | Rain 和 Lucas 相关网站 | — |
 
 ## Git 历史
 
-各项目默认分支的原始提交已合并至本仓库，其他原始分支保存在 `legacy/<项目名>/<分支名>`，原始标签保存在 `<项目名>/<标签名>`。原仓库继续提供原有发布记录和历史资料。
+各项目默认分支的原始提交已合并至本仓库，其他原始分支保存在 `legacy/<项目名>/<分支名>`，原始标签保存在 `<项目名>/<标签名>`。统一网页入口：[个人程序与游戏](https://davidren2000h.github.io/personal-projects/)。
